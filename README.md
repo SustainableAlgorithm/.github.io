@@ -19,6 +19,11 @@ A research project exploring monthly crime-count forecasting across Phoenix poli
 ### [Undergraduate Crime Statistics: Phoenix Monthly Trends](undergraduate-crime-statistics.md)
 An early Python/pandas project that explored monthly incident counts and visualization. It is a precursor to the later crime-forecasting work. Source CSVs are not published; data-quality checks and a one-record discrepancy with a manually entered notebook series are documented.
 
+## Sustainability research and stakeholder communication
+
+### [Sustainability Research & Stakeholder Studies](sustainability/README.md)
+Selected undergraduate research and presentation work on population and resource sustainability, plus a stakeholder interview and presentation about Fox Run Farmstead. These projects demonstrate research, systems thinking, and communication beyond the technical portfolio.
+
 ## Machine learning and AI
 
 - [ACO 494: Pokémon Battles in Reinforcement Learning](aco494-pokemon-reinforcement-learning.md) — collaborative literature review and presentation comparing RL approaches including Q-learning, SARSA, actor-critic/PPO, DQN, DDPG, and opponent-adaptive learning.
